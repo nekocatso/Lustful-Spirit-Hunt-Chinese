@@ -32,6 +32,8 @@ ALL_GLOSSARY = {
     "Yurei": "幽灵姬",
     "Thundergirl": "雷女",
     "Rai-onna": "雷女",
+    "Elder Thunder Girl": "雷女长老",
+    "Elder Rai-onna": "雷女长老",
     "Suck-ass-bee": "吸淫蜂",
     "Succubus": "吸淫蜂",
     "Photogenic": "魅影",
@@ -132,8 +134,8 @@ ALL_GLOSSARY = {
     "Liz": "蓮",
     "Tori": "朋",
     "Tomori": "朋",
-    "Rachel": "瑠美",
-    "Ryomi": "瑠美",
+    "Rachel": "凉美",
+    "Ryomi": "凉美",
     # --- 配角 ---
     "Harleen": "博美",
     "Hinata": "博美",
@@ -325,6 +327,23 @@ ALL_GLOSSARY = {
     "Tsunade": "纲手",                      # 名都子之姐妹
     "Touma": "诚",                          # 太一之子（平行世界）
     "Wataru": "亘",                         # 美月之夫
+    # --- 0.41 版本新增角色 ---
+    "Atsumu": "敦",                         # 新角色
+    "Aurora": "敦",                         # Atsumu的英文变体
+    "Youhei": "洋平",                       # 新角色
+    "Xander": "洋平",                       # Youhei的英文变体
+    "Nancy": "奈央",                        # 新角色
+    "Nanoka": "奈央",                       # Nancy的日文名
+    "Reiji": "礼司",                        # 新角色
+    "Mio": "澪",                            # 0.41新版角色，替代旧版May/五月
+    "Mrs. Ingram": "英格拉姆夫人",          # 新角色
+    "Nobuko": "信子",                       # 英格拉姆夫人的日文名
+    "Nobuko Ishida": "石田信子",            # 全名
+    # --- 0.41 新增英文变体（现有角色） ---
+    "Angelo": "青音",                       # Aone的英文变体
+    "Tom": "武",                            # Takeshi的英文变体
+    "Chloe": "千留",                        # Chiru的英文变体
+    "Leon": "利昂",                         # 原仅出现在"Tori X Leon"，现为独立角色
     # =========================================================================
     # =========================================================================
     "Video Camera": "摄像机",
@@ -485,6 +504,12 @@ ALL_GLOSSARY = {
     "Secret Orgy Shed": "秘密群P小屋",
     "Sex Club": "性爱俱乐部",
     "Game Parlour": "游戏厅",
+    # --- 0.41 版本新增地点 ---
+    "Sundawn Apartments": "朝霞庄",
+    "Broken Soul Universe": "碎魂界",
+    "Universe Zero": "零界",
+    "Xanders's Ghosthunting Base": "洋平狩猎所",
+    "Youhei's Ghostfucking Base": "洋平狩猎所",
     # --- .pyc 补充区域名 ---
     "Airport": "机场",
     "Backalley 1": "暗巷1号",
@@ -527,6 +552,10 @@ ALL_GLOSSARY = {
     "Haunted Items": "灵异物品",
     "Travel Passes": "通行令",
     "Lifetime Pass": "通行证",
+    # --- 0.41 版本新增 UI 术语 ---
+    "Modded NPC": "模组NPC",
+    "Interact": "交互",
+    "Luna's Bedroom key": "月子的卧室钥匙",
     # --- .pyc 补充 UI 术语 ---
     "Pause": "暂停",
     "Resume": "继续",
@@ -680,6 +709,18 @@ ALL_GLOSSARY = {
     "Sex Orgy": "性爱狂欢",
     "Tori X Leon": "朋 × 利昂",
     "Anya X Harold": "瑞希 × 一",
+    # --- 0.41 版本新增解锁动画 ---
+    "Harleen X Mason": "博美 × 増夫",
+    "Nancy X Mason": "奈央 × 増夫",
+    "Judy X Mason": "纯纱 × 増夫",
+    "Mason X Luna Game On!": "増夫 × 月子 游戏开始！",
+    "Brittany X Tom": "布列塔尼 × 武",
+    "Ursula X Harry": "由美子 × 哈里",
+    "Chloe X Mason": "千留 × 増夫",
+    "Aurora X Xander": "敦 × 洋平",
+    "Ursula's Street": "由美子的街头",
+    "May's": "澪的",
+    "Mrs. Ingram's": "英格拉姆夫人的",
     # =========================================================================
     # 十九、猜拳游戏术语
     # =========================================================================

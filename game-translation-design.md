@@ -35,6 +35,7 @@
 | 10 | Conjurer | 咒唤师 | 召唤系灵媒 |
 | 11 | You-Rei? | 幽灵姬 | 日式幽灵 + 姬 |
 | 12 | Thundergirl | 雷女 | Rai-onna 雷之女 |
+| 12a | Elder Thunder Girl | 雷女长老 | Elder Rai-onna 高级变体 |
 | 13 | Suck-ass-bee | 吸淫蜂 | Succubus 淫魔 + 蜂的双关 |
 | 14 | Photogenic | 魅影 | 拍照相关的魅影 |
 | 15 | Serpent-End | 濡女 | Nure-onna 日式濡女 |
@@ -94,7 +95,7 @@
 | 美佐枝 | Michelle | Misae | Misai | 奖金 |
 | 蓮 | Len | Len / Liz | — | 双倍精力 |
 | 朋 | Tori | Tomori | — | 第二钱包 |
-| 瑠美 | Rachel | Ryomi | — | 性爱治疗 |
+| 凉美 | Rachel | Ryomi | — | 性爱治疗 |
 
 #### 配角
 
@@ -186,6 +187,26 @@
 | 北本夫人 | — | Mrs. Kitamoto | 仅 Others |
 | 松冢女士 | — | Ms. Matsuzaka | 仅 Others |
 | 陌生人 | Stranger | Stranger | 同名 |
+
+#### 0.41 版本新增角色
+
+| 中文名 | 英文名 | 日文名 | 其他变体 | 身份 |
+|--------|--------|--------|---------|------|
+| 敦 | Atsumu / Aurora | Atsumu | — | 新角色 |
+| 洋平 | Youhei / Xander | Youhei | — | 新角色 |
+| 奈央 | Nancy / Nanoka | Nanoka | — | 新角色 |
+| 礼司 | Reiji | Reiji | — | 新角色 |
+| 澪 | Mio | Mio | — | 0.41新版角色 |
+| 英格拉姆夫人 | Mrs. Ingram | Nobuko | Nobuko Ishida, 石田信子 | 新角色 |
+
+#### 0.41 新增英文变体（现有角色）
+
+| 中文名 | 新增英文名 | 原有名 | 说明 |
+|--------|-----------|--------|------|
+| 青音 | Angelo | Aone | 0.41新增英文名 |
+| 武 | Tom | Takeshi | 0.41新增英文名 |
+| 千留 | Chloe | Chiru | 0.41新增英文名 |
+| 利昂 | Leon | Leon | 原仅出现在"Tori X Leon"，现为独立角色 |
 
 #### 鬼魂真名
 
@@ -371,6 +392,11 @@
 | Hot Girl Club | 美人俱乐部 | 意译 |
 | Karasuyama Household | 乌山家 | 増夫家 |
 | Sakurai Household | 樱井家 | 纯纱家 |
+| Sundawn Apartments | 朝霞庄 | 0.41新增公寓 |
+| Broken Soul Universe | 碎魂界 | 0.41新增区域 |
+| Universe Zero | 零界 | 0.41新增区域 |
+| Xanders's Ghosthunting Base | 洋平狩猎所 | 0.41新增基地 |
+| Youhei's Ghostfucking Base | 洋平狩猎所 | 同上（日文版） |
 
 ---
 
@@ -399,6 +425,9 @@
 | Haunted Items | 灵异物品 |
 | Travel Passes | 通行令 |
 | Lifetime Pass | 通行证 |
+| Modded NPC | 模组NPC | 0.41新增 |
+| Interact | 交互 | 0.41新增 |
+| Luna's Bedroom key | 月子的卧室钥匙 | 0.41新增 |
 
 ---
 
@@ -530,6 +559,17 @@
 | Sex Orgy | 性爱狂欢 |
 | Tori X Leon | 朋 × 利昂 |
 | Anya X Harold | 瑞希 × 一 |
+| Harleen X Mason | 博美 × 増夫 |
+| Nancy X Mason | 奈央 × 増夫 |
+| Judy X Mason | 纯纱 × 増夫 |
+| Mason X Luna Game On! | 増夫 × 月子 游戏开始！ |
+| Brittany X Tom | 布列塔尼 × 武 |
+| Ursula X Harry | 由美子 × 哈里 |
+| Chloe X Mason | 千留 × 増夫 |
+| Aurora X Xander | 敦 × 洋平 |
+| Ursula's Street | 由美子的街头 |
+| May's | 澪的 |
+| Mrs. Ingram's | 英格拉姆夫人的 |
 
 ---
 
